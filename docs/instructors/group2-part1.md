@@ -4,7 +4,7 @@
 
 **Frame:** this cohort owns the streaming domain in `mediapulse_base`. `mediapulse_analytics` is their real consumer. The spine of the day: `fct_streaming_events` is `access: public` but self-admits a join fan-out - "allowed to reference" and "safe to depend on" are different claims, discovered in 1.1, fixed in 1.2, contracted in 1.4.
 
-**Setup:** `set_up_project` must already be seeded. Students need dbt Cloud access to both projects + Snowflake SSO. Branch: `dpg/<your_name>/day1`.
+**Setup:** `set_up_project` must already be seeded. Students need dbt Cloud access to both projects + Snowflake SSO. Branch: `company/<your_name>/day1`.
 
 **Watch out:** the business overview calls the current platform **StreamVault**; the `streaming` source YAML in `mediapulse_base` calls it **PulseStream**. Unreconciled - pick one before presenting.
 
