@@ -4,7 +4,7 @@
 
 **Frame:** audience is assumed fluent (skill level, not shared repo history - see below). Day 1 builds forward: onboard → hit real CRM volatility + a planted fee bug → build a genuinely new consolidated streaming model from legacy + current data → govern it and CRM for a new consumer.
 
-**Setup:** `set_up_project` must already be seeded. Students need dbt Cloud access to both projects + Snowflake SSO. Branch: `dpg/<your_name>/day1`.
+**Setup:** `set_up_project` must already be seeded. Students need dbt Cloud access to both projects + Snowflake SSO. Branch: `company/<your_name>/day1`.
 
 **Watch out:** the business overview calls the current platform **StreamVault**; the `streaming` source YAML calls it **PulseStream**. Unreconciled - pick one. The legacy platform is consistently **StreamView** everywhere.
 
